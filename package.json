@@ -1,0 +1,30 @@
+{
+  "name": "riseupweb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "npm run lint:html && npm run lint:css",
+    "lint:html": "html-validate index.html",
+    "lint:css": "stylelint \"assets/css/main.css\" \"assets/css/about.css\" \"assets/css/one-page-style.css\"",
+    "lint:css:fix": "stylelint \"assets/css/main.css\" \"assets/css/about.css\" \"assets/css/one-page-style.css\" --fix",
+    "test": "npm run lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremydstone/riseupweb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jeremydstone/riseupweb/issues"
+  },
+  "homepage": "https://github.com/jeremydstone/riseupweb#readme",
+  "devDependencies": {
+    "html-validate": "^10.11.1",
+    "stylelint": "^17.4.0",
+    "stylelint-config-standard": "^40.0.0"
+  }
+}
