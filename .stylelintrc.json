@@ -1,0 +1,9 @@
+{
+	"extends": "stylelint-config-standard",
+	"rules": {
+		"no-descending-specificity": null,
+		"selector-class-pattern": null,
+		"font-family-no-missing-generic-family-keyword": null
+	},
+	"ignoreFiles": ["assets/css/bootstrap.min.css", "assets/css/ionicons*.css", "assets/css/owl.*.css", "assets/src/**"]
+}
